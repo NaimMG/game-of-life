@@ -18,7 +18,7 @@ Une implémentation Python moderne, modulaire et riche en fonctionnalités du c�
 
 Voici le détail de chaque fichier du projet pour vous aider à naviguer :
 
-### 核心 Core (Le Moteur)
+### 🚗 Core (Le Moteur)
 *   **`main.py`** : 
     *   📌 **Point d'entrée du programme.** Il demande à l'utilisateur la taille de la grille et lance l'interface graphique. C'est le chef d'orchestre.
 *   **`game_of_life.py`** : 
